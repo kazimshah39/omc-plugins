@@ -97,7 +97,7 @@
       "install": {
         "type": "github-release"
       },
-      "version": "0.1.4",
+      "version": "0.1.8",
       "locales": {
         "zh-CN": {
           "description": "使用独立的 Headroom 服务压缩符合条件的请求文本，在匹配的 Combo Access 回退中复用压缩结果，并通过 Headroom 看板查看节省量。"
